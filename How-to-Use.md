@@ -2,8 +2,12 @@
 * Requirements:
   1. **A fake facebook profile.** That's the profile that will make the comment. Take note of your **e-mail, password and birthday**. Make sure you have joined all the right groups and you can view and comment your desired posts. The app doesn't work if you comment on your own posts, so don't use your main fb account.
   2. **A text file with your permalinks.** Aka, posts you want to bump. It should look something like this...
-![Imgur](https://i.imgur.com/1Ro4gCF.png)
+![Imgur](https://i.imgur.com/1Ro4gCF.png) 
 
+***
+
+To get a post's permalink just click on the date and copy the URL.
+![Imgur](https://i.imgur.com/QWSINQb.png)
 
 ***
 
