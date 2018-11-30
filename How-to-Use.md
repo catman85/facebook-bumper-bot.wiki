@@ -4,7 +4,7 @@
   2. **A text file with your permalinks.** Aka, posts you want to bump. It should look something like this...
 ![Imgur](https://i.imgur.com/1Ro4gCF.png) 
   3. Install the latest version of [firefox.](https://www.mozilla.org/en-US/firefox/new/)
-  4. [Install Java.](https://www.java.com/en/download/)
+  4. Install [Java SE Runtime Environment 10.0.2](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase10-4425482.html) in your system of choice.
 
 ***
 
